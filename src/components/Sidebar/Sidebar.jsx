@@ -8,7 +8,6 @@ import Profile from "./Profile";
 import SettingsLink from "./SettingsLink";
 import { FaGithub } from "react-icons/fa";
 import { MdOutlineMenu } from "react-icons/md";
-import Image from "next/image";
 import Link from "next/link";
 import { useDispatch } from "react-redux";
 import { setProgress } from "@/redux/features/loadingBarSlice";
