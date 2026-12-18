@@ -17,20 +17,19 @@ export const SITE_HOST = (() => {
   }
 })();
 
-export const SITE_NAME = "Hayasaka";
-export const SITE_BRAND = "Hayasaka Music";
-export const SITE_TAGLINE = "Free Open-Source Music Streaming Web App";
+export const SITE_NAME = "LAZYNOX MUSIC";
+export const SITE_BRAND = "LAZYNOX MUSIC";
+export const SITE_TAGLINE = "Your sound. Your space.";
 export const GITHUB_URL = "https://github.com/himanshu8443/hayasaka";
 
-export const DEFAULT_TITLE = `${SITE_NAME} - ${SITE_TAGLINE}`;
+export const DEFAULT_TITLE = `${SITE_NAME} — ${SITE_TAGLINE}`;
 export const DEFAULT_DESCRIPTION =
-  "Hayasaka is a free, open-source music streaming web app built with Next.js. Discover trending Bollywood, Hindi, Punjabi, English, and regional songs, browse albums and artists, and create custom playlists.";
+  "LAZYNOX MUSIC is your space to discover songs, explore artists and albums, and build playlists around every mood.";
 
 export const DEFAULT_KEYWORDS = [
-  "hayasaka",
-  "hayasaka music",
-  "hayasaka app",
-  "hayasaka.8man.in",
+  "lazynox music",
+  "lazynox",
+  "music streaming",
   "open source music streaming",
   "music streaming web app",
   "online music player",
@@ -46,7 +45,7 @@ export const DEFAULT_KEYWORDS = [
 ];
 
 export const OG_IMAGE = "/icon-512x512.png";
-export const TWITTER_HANDLE = "@hayasaka_music";
+export const TWITTER_HANDLE = "";
 
 export const ORG_CONTACT_EMAIL = "fryingpanuu@gmail.com";
 
