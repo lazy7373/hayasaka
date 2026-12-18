@@ -29,7 +29,7 @@ const Navbar = () => {
             <Link href="/" onClick={() => dispatch(setProgress(100))} className="lazynox-wordmark" aria-label="LAZYNOX MUSIC home">
               <span className="lazynox-mark">▶</span>
               <span><strong>LAZYNOX</strong><small>M U S I C</small></span>
-            </Link>     </Link>
+            </Link>
           </div>
         </div>
         <div className="relative flex items-center justify-end">
