@@ -1,7 +1,5 @@
 "use client";
 import React from "react";
-import logo from "../assets/hayasaka.png";
-import Image from "next/image";
 import Searchbar from "./Searchbar";
 import UpdatesBell from "./UpdatesBell";
 import Link from "next/link";
