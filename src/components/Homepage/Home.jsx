@@ -15,7 +15,7 @@ import ListenAgain from "./ListenAgain";
 const Home = ({ initialData = null }) => {
   const [data, setData] = useState(initialData);
   const [loading, setLoading] = useState(!initialData);
-  const [salutation, setSalutation] = useState("Welcome to Hayasaka");
+  const [salutation, setSalutation] = useState("Welcome to LAZYNOX");
   const dispatch = useDispatch();
   const { activeSong, isPlaying } = useSelector((state) => state.player);
   const { languages } = useSelector((state) => state.languages);
@@ -62,15 +62,17 @@ const Home = ({ initialData = null }) => {
   return (
     <div>
       <OnlineStatus />
-      <div className="mx-2 my-7">
-        <h1 className="text-4xl font-bold text-white flex items-center gap-2">
-          <span>{salutation}</span>
-          <GiMusicalNotes aria-hidden="true" />
-        </h1>
-        <p className="mt-2 text-sm text-gray-400">
-          Free, open-source music streaming web player
-        </p>
-      </div>
+      <section className="lazynox-hero mx-2 my-7">
+        <div className="lazynox-hero-copy">
+          <span className="lazynox-eyebrow">YOUR SOUND. YOUR SPACE.</span>
+          <h1>Discover your<br /><em>next favourite.</em></h1>
+          <p>Find the sound that moves you. Explore fresh releases, artists and playlists.</p>
+          <div className="lazynox-hero-note"><span className="lazynox-live-dot" />  
+            {salutation} <GiMusicalNotes aria-hidden="true" />
+          </div>
+        </div>
+        <div className="lazynox-hero-orb" aria-hidden="true"><span>♫</span></div>
+      </section></div>
 
       <ListenAgain />
 
