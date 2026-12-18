@@ -72,7 +72,7 @@ const Home = ({ initialData = null }) => {
           </div>
         </div>
         <div className="lazynox-hero-orb" aria-hidden="true"><span>♫</span></div>
-      </section></div>
+      </section>
 
       <ListenAgain />
 
