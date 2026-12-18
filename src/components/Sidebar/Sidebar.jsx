@@ -30,15 +30,9 @@ const Sidebar = ({ showNav, setShowNav }) => {
         />
         <div className="flex justify-center items-center">
           <Link href="/">
-            <Image
-              onClick={() => {
-                setShowNav(false);
-                dispatch(setProgress(100));
-              }}
-              src={logoWhite}
-              alt="Hayasaka logo"
-              className="lg:py-2 aspect-video w-[135px] h-[30.741px] lg:h-[58px] lg:w-[190px]"
-            />
+            <span onClick={() => { setShowNav(false); dispatch(setProgress(100)); }} className="lazynox-wordmark cursor-pointer">
+              <span className="lazynox-mark">▶</span><span><strong>LAZYNOX</strong><small>M U S I C</small></span>
+            </span>    />
           </Link>
         </div>
       </div>
