@@ -32,7 +32,7 @@ const Sidebar = ({ showNav, setShowNav }) => {
           <Link href="/">
             <span onClick={() => { setShowNav(false); dispatch(setProgress(100)); }} className="lazynox-wordmark cursor-pointer">
               <span className="lazynox-mark">▶</span><span><strong>LAZYNOX</strong><small>M U S I C</small></span>
-            </span>    />
+            </span>
           </Link>
         </div>
       </div>
